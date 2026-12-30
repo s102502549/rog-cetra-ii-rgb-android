@@ -1,0 +1,38 @@
+name: Publish verified Android release
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RELEASE_TAG: v1.1.0
+      SOURCE_COMMIT: 96beb4074cacefc4a19fd03a504c35ce4902e3dd
+    steps:
+      - name: Check out the reviewed package
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify file, source revision and Android certificate
+        working-directory: distribution
+        run: |
+          set -euo pipefail
+          sha256sum --check --strict SHA256SUMS
+          test "$(sha256sum Cetra-Light.apk | cut -d' ' -f1)" = "d50a1db735a74daf99086438823b1d19d4e552c1728747e2f9d2fb8f2303274e"
+          unzip -p Cetra-Light.apk META-INF/version-control-info.textproto | grep -F "$SOURCE_COMMIT"
+          signer=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)
+          "$signer" verify --print-certs Cetra-Light.apk > "$RUNNER_TEMP/certificate.txt"
+          grep -Fx "Signer #1 certificate SHA-256 digest: 6de2c5f490357cb2343ec82ffc70fe2eb90b7a83e156b99576b5c8d6c0524b11" "$RUNNER_TEMP/certificate.txt"
+      - name: Publish signed APK and checksum to GitHub Releases
+        working-directory: distribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --target "$SOURCE_COMMIT" \
+            --title "Cetra Light 1.1.0 — Turn off or change ROG Cetra II RGB on Android" \
+            --notes-file release.md Cetra-Light.apk SHA256SUMS
