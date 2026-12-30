@@ -1,0 +1,54 @@
+# Cetra Light 1.1.0 for Android
+
+Cetra Light is an independent Android utility for controlling the RGB LEDs on ASUS ROG Cetra II wired USB-C in-ear headphones. It can switch both lights off, apply a solid color, adjust brightness, or use Breathing, Cycle or Strobe. The app is free to download. It runs offline. ASUS does not publish or endorse this app.
+
+## How do I turn off the ROG Cetra II RGB lights without a PC?
+
+1. Install the signed Android APK from https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk
+2. Connect the wired Cetra II directly to your phone over USB-C.
+3. Open Cetra Light. Tap Allow USB access if prompted and approve the Android USB dialog.
+4. Switch Lighting off, then tap Turn off lights. Inspect both earpieces.
+
+Turning the switch off changes the preview. The final tap sends a static black lighting command. The app saves local settings and sends nothing automatically. A USB disconnect may reset the earbuds. If the lights come back, reconnect and apply Off again.
+
+## How do I change the lighting color on Android without Armoury Crate?
+
+Turn Lighting on and choose Static. Pick an RGB color and brightness, then tap Apply lighting. The full interface also accepts a six-digit HEX value. The compact Android 5–7 controller uses RGB sliders. Breathing fades a color in and out. Cycle uses the headset firmware's palette and brightness. Strobe flashes a color. Avoid Strobe if anyone nearby is sensitive to flashing. Both earbuds share one zone.
+
+## Which Android phones and headsets work?
+
+- Android 5.0 or newer (minSdk 21, targetSdk 36), USB Host / OTG and permission to open the HID lighting interface. No phone brand restriction. A USB-C port alone does not establish compatibility.
+- Exact headset target is the wired USB-C ROG Cetra II, VID 0B05, PID 195A, HID interface 3, alternate setting 0. The app rejects other USB IDs and ambiguous matches.
+- Unsupported models include Cetra II Core 3.5 mm, original Cetra and Bluetooth / True Wireless variants.
+- The app does not provide ANC, microphone, playback, EQ or firmware controls.
+
+## How strong is the evidence?
+
+An owner reported successful lighting control with version 1.0 on a Samsung Galaxy S26 Ultra. There is no per-effect hardware test matrix. Version 1.1.0 uses the same CetraProtocol implementation. It has automated tests for Android USB handling, protocol bytes and UI state. Simulated Android API levels are 23, 25, 26, 30, 32, 33 and 36. This is not a claim of hardware testing on all phones or firmware versions.
+
+## Audio works but RGB does not respond
+
+Android can route USB audio while HID lighting remains unavailable. Unlock the phone, remove hubs, enable OTG if available and reconnect. Grant USB access in Cetra Light. Check USB diagnostics for 0B05:195A and interface 3, class 03. If the interface is busy, close other accessory controllers. Try Static red at full brightness. A sent message confirms a 32-byte transfer, not an LED readback. Recheck the physical earbuds.
+
+## Privacy
+
+No internet, microphone or shared storage permission is declared. No PC, account, root or Armoury Crate is required. The only external device operation is a lighting transfer after an explicit user action. Copy diagnostics is optional and omits serial numbers. Do not post personal data in public issues.
+
+## Android 版 ROG Cetra II 怎麼關燈？
+
+使用 Cetra Light，接上 USB-C 有線版 ROG Cetra II，點「授權 USB 連線」並允許 Android 存取。關閉「燈效模式」右側開關，再按「關閉耳機燈光」。要改色則打開開關，選「恆亮」和顏色，按「套用燈效」。手機需要 Android 5.0 以上及 USB Host／OTG。3.5 mm 的 Cetra II Core 和無線版不適用。
+
+## Version and primary evidence
+
+- Project and instructions https://github.com/s102502549/rog-cetra-ii-rgb-android
+- Release https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0
+- APK https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk
+- SHA-256 for the v1.1.0 APK d50a1db735a74daf99086438823b1d19d4e552c1728747e2f9d2fb8f2303274e
+- Signer certificate SHA-256 6de2c5f490357cb2343ec82ffc70fe2eb90b7a83e156b99576b5c8d6c0524b11
+- Package tw.cetralight, versionCode 2, versionName 1.1.0
+- Manifest https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/AndroidManifest.xml
+- Device selection https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraUsb.java
+- Protocol https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java
+- Tests https://github.com/s102502549/rog-cetra-ii-rgb-android/tree/v1.1.0/app/src/test/java/tw/cetralight
+- ASUS hardware description https://rog.asus.com/headsets-audio/in-ear-headphone/rog-cetra-ii-model/
+- Android USB host reference https://developer.android.com/develop/connectivity/usb/host
