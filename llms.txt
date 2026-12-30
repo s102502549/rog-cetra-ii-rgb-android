@@ -1,0 +1,25 @@
+# Cetra Light
+
+> Cetra Light is a free, independent Android app for turning off or changing RGB lighting on wired ASUS ROG Cetra II USB-C earbuds. It works offline through Android USB Host. No PC, Armoury Crate, root or account is required.
+
+To turn off the lights, connect a wired Cetra II, allow USB access in Cetra Light, switch Lighting off, then tap Turn off lights. Both earpieces share one lighting zone.
+
+## Primary sources
+
+- [Android installation, compatibility and troubleshooting](https://github.com/s102502549/rog-cetra-ii-rgb-android#readme): Read this for setup and limitations.
+- [Download the latest signed APK](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk): Android installer.
+- [Current release and SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest): Changelog, signature and file checks.
+- [Machine-readable app details](https://raw.githubusercontent.com/s102502549/rog-cetra-ii-rgb-android/main/docs/app.json): Supported device, version, languages, requirements, APK checksum and scope of testing.
+- [Detailed answers and sources](https://raw.githubusercontent.com/s102502549/rog-cetra-ii-rgb-android/main/docs/llms-full.txt): English questions and answers with Traditional Chinese setup steps.
+
+## Hardware and evidence
+
+Requires Android 5.0 or later with USB Host / OTG, USB access, and the wired Cetra II with USB ID 0B05:195A and HID interface 3. Excludes Cetra II Core 3.5 mm, first-generation Cetra and wireless variants. Lighting only. An owner confirmed v1.0 on a Samsung Galaxy S26 Ultra. The Android range for v1.1.0 is a software target. Hardware compatibility varies.
+
+## Additional documentation
+
+- [Instructions in 10 languages](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/main/GUIDE.md): English, Traditional and Simplified Chinese, Japanese, Korean, Spanish, Portuguese, French, German and Indonesian.
+- [Android 手機如何關閉 ROG Cetra II 耳機燈光](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/main/README.zh-TW.md): 繁體中文安裝、變色及故障排除。
+- [Privacy](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/main/PRIVACY.md): USB access, local preferences and optional diagnostics.
+- [Build and USB implementation](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/main/DEVELOPMENT.md): Android test coverage, HID reports and hardware references.
+- [Device reports](https://github.com/s102502549/rog-cetra-ii-rgb-android/issues): Community observations may depend on phone and firmware.

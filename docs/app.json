@@ -1,0 +1,100 @@
+{
+  "name": "Cetra Light",
+  "version": "1.1.0",
+  "version_code": 2,
+  "package_id": "tw.cetralight",
+  "description": "Turn off the RGB lights on your wired ASUS ROG Cetra II or pick your own color. Cetra Light works offline on Android without a PC, root or Armoury Crate.",
+  "project": "https://github.com/s102502549/rog-cetra-ii-rgb-android",
+  "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "id",
+    "ja",
+    "ko",
+    "pt",
+    "zh-Hans",
+    "zh-Hant"
+  ],
+  "pages": {
+    "en": "https://s102502549.github.io/rog-cetra-ii-rgb-android/",
+    "zh-Hant": "https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/",
+    "zh-Hans": "https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-cn/",
+    "ja": "https://s102502549.github.io/rog-cetra-ii-rgb-android/ja/",
+    "ko": "https://s102502549.github.io/rog-cetra-ii-rgb-android/ko/",
+    "es": "https://s102502549.github.io/rog-cetra-ii-rgb-android/es/",
+    "pt": "https://s102502549.github.io/rog-cetra-ii-rgb-android/pt/",
+    "fr": "https://s102502549.github.io/rog-cetra-ii-rgb-android/fr/",
+    "de": "https://s102502549.github.io/rog-cetra-ii-rgb-android/de/",
+    "id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/id/"
+  },
+  "release": "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+  "release_apk": "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk",
+  "latest_apk": "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk",
+  "sha256": "d50a1db735a74daf99086438823b1d19d4e552c1728747e2f9d2fb8f2303274e",
+  "bytes": 100189,
+  "signer_certificate_sha256": "6de2c5f490357cb2343ec82ffc70fe2eb90b7a83e156b99576b5c8d6c0524b11",
+  "android": {
+    "min_api": 21,
+    "minimum_version": "5.0",
+    "target_api": 36,
+    "requires_usb_host": true,
+    "internet_permission": false,
+    "microphone_permission": false,
+    "root_required": false
+  },
+  "hardware": {
+    "name": "ASUS ROG Cetra II",
+    "connection": "wired USB-C",
+    "usb_id": "0B05:195A",
+    "hid_interface": 3,
+    "alternate_setting": 0,
+    "lighting_zones": 1,
+    "excludes": [
+      "Cetra II Core 3.5 mm",
+      "ROG Cetra (first generation)",
+      "Cetra True Wireless"
+    ]
+  },
+  "effects": [
+    "Static",
+    "Breathing",
+    "Cycle",
+    "Strobe",
+    "Off"
+  ],
+  "limitations": [
+    "Cycle uses automatic brightness and color",
+    "No audio or ANC controls",
+    "No LED readback",
+    "USB access may need to be granted after reconnecting"
+  ],
+  "how_to_turn_off": [
+    "Download the signed APK from GitHub Releases. Open the file and follow the Android installer. If prompted, allow this installation source. You can turn that permission off afterward.",
+    "Plug the wired earbuds directly into your phone. Open Cetra Light, tap “Allow USB access” if prompted and approve the Android dialog.",
+    "Switch Lighting off, then tap “Turn off lights”. The switch changes the preview. The final tap sends the command to both earbuds."
+  ],
+  "hardware_reports": [
+    {
+      "phone": "Samsung Galaxy S26 Ultra",
+      "version": "1.0",
+      "status": "Owner reported lighting control works"
+    }
+  ],
+  "software_tests": {
+    "version": "1.1.0",
+    "robolectric_api": [
+      23,
+      25,
+      26,
+      30,
+      32,
+      33,
+      36
+    ],
+    "physical_device_test": false
+  },
+  "support": "https://github.com/s102502549/rog-cetra-ii-rgb-android/issues/new?template=compatibility.yml",
+  "independent_of_asus": true
+}

@@ -1,6 +1,6 @@
 # Cetra Light ｜ 用 Android 關閉或調整 ROG Cetra II RGB 燈效
 
-[**下載 Android 安裝檔**](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk) · [版本說明與 SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest) · [English](README.md)
+[**下載 Android 安裝檔**](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk) · [版本說明與 SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest) · [English](README.md) · [十種語言使用指南](GUIDE.md)
 
 [![關掉燈光，繼續聽歌。Cetra Light 讓你直接用 Android 控制 ROG Cetra II 的 RGB 燈效。](docs/assets/cetra-light-zh.png)](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest)
 
@@ -58,5 +58,7 @@ Android 5 到 7 或無法正常使用新版 WebView 的裝置，會改用原生�
 App 不需要網路、麥克風或共用儲存空間權限。耳機內建麥克風，Android 的 USB 授權視窗可能因此提到音訊。Cetra Light 只控制燈效，音量、播放和主動降噪由原有的控制方式操作。
 
 [隱私說明](PRIVACY.md) · [建置、測試和 USB 協定](DEVELOPMENT.md)
+
+[專案摘要](llms.txt) · [機器可讀的相容性與版本資料](docs/app.json) · [純文字問答](docs/llms-full.txt) · [宣傳圖與分享文案](PRESS.md)
 
 本專案由社群獨立開發，與 ASUS 沒有隸屬或代言關係。ASUS、ROG 與 Cetra 商標均屬原權利人。

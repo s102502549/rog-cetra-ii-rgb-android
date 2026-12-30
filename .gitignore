@@ -13,3 +13,4 @@ node_modules/
 
 # Only the verified public release binary is tracked.
 !distribution/Cetra-Light.apk
+site/__pycache__/

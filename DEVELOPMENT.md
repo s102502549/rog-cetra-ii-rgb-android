@@ -38,3 +38,29 @@ Neither test suite talks to physical earbuds. For a hardware check, put the earb
 - [Android USB host documentation](https://developer.android.com/develop/connectivity/usb/host).
 - Chakra Petch by The Chakra Petch Project Authors is distributed under the [SIL Open Font License 1.1](app/src/main/assets/OFL.txt).
 - ASUS, ROG and Cetra are trademarks of their respective owner. This independent project has no ASUS affiliation or endorsement.
+
+## Multilingual documentation
+
+The installation guide and the static site are generated from [the editorial translations](site/translations.py) and the APK interface dictionaries. The public site has no build-time dependencies on GitHub Pages. It serves the files under `docs/`. Installation instructions, compatibility, download links and FAQ text are present in HTML with JavaScript disabled. JavaScript adds the color preview.
+
+After changing the translations, run the following from the repository root.
+
+```sh
+python3 -B site/build.py
+node tests/site.cjs
+```
+
+To regenerate the product cards and localized screenshots, use `node tests/capture.cjs` with Playwright and fonts for all supported scripts. The screenshots use a simulated connection. All illustrations come from the bundled HTML and SVG.
+
+## Release provenance
+
+- The v1.1.0 tag points to the source commit recorded in the APK. Later documentation and distribution commits do not alter the APK.
+- The [manual release workflow](.github/workflows/publish.yml) checks the SHA-256 file digest, embedded revision, Android signatures and signing certificate before publishing a pre-signed APK. It does not handle a private key. Its pinned values refer specifically to v1.1.0.
+- Use the [published APK and checksums](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) together. Run the following from the directory containing both downloaded files. The second command requires Android Build Tools.
+
+```sh
+sha256sum -c SHA256SUMS
+apksigner verify --verbose --print-certs Cetra-Light.apk
+```
+
+The SHA-256 fingerprint of the Android signing certificate is `6de2c5f490357cb2343ec82ffc70fe2eb90b7a83e156b99576b5c8d6c0524b11`.
