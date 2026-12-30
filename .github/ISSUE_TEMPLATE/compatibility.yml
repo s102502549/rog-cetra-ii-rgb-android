@@ -1,0 +1,46 @@
+name: Report Android compatibility
+description: Tell other owners what worked or where setup stopped. 歡迎回報手機相容性。
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use this form for the **wired USB-C ASUS ROG Cetra II**. Success reports are welcome in any language. Reports are public. Omit serial numbers, IMEI, email, account names and full device logs.
+  - type: input
+    id: phone
+    attributes:
+      label: Phone or tablet model / 手機或平板型號
+      placeholder: Brand and exact model
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Android version and Cetra Light version / 系統與 App 版本
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: What happened? / 結果
+      options:
+        - Lighting changed on the earbuds
+        - Device missing or no HID
+        - USB access or connection problem
+        - Transfer succeeded but lighting did not change
+        - Other or partial success
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you try and what did each earbud do? / 操作及實際燈效
+      description: Note whether you used a USB adapter or enabled OTG. Test a solid color or lights off. You can skip Strobe.
+    validations:
+      required: true
+  - type: textarea
+    id: usb
+    attributes:
+      label: Optional USB diagnostics / 選填 USB 診斷資訊
+      description: Tap the connection status or USB diagnostics, then Copy diagnostics. Review the text before sharing.
+      render: text
