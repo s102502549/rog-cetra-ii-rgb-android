@@ -37,10 +37,12 @@ def write_page(tag, t):
     ui = json.loads((ASSETS / f'locales/{tag}.json').read_text())
     hero = "cetra-light-zh.png" if tag == "zh-Hant" else "cetra-light.png"
     img = f"app-{tag}.jpg"
-    links = []
+    head_tags = []
+    if url == BASE:
+        head_tags.append('<meta name="google-site-verification" content="pKQnBwLhaUVVJu_eyrszNS07mp-u0GR3Kc4h-UHEMcQ" />')
     lang_menu = []
     for lang, other in PAGES.items():
-        links.append(f'<link rel="alternate" hreflang="{lang}" href="{BASE}{other["path"]}">')
+        head_tags.append(f'<link rel="alternate" hreflang="{lang}" href="{BASE}{other["path"]}">')
         active = ' aria-current="page"' if lang == tag else ''
         lang_menu.append(f'<a href="{root}{other["path"]}" hreflang="{lang}" lang="{lang}"{active}>{other["language"]}</a>')
     schema = {
@@ -85,7 +87,7 @@ def write_page(tag, t):
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#090a0f">
 <link rel="canonical" href="{url}">
-{chr(10).join(links)}
+{chr(10).join(head_tags)}
 <link rel="alternate" hreflang="x-default" href="{BASE}">
 <link rel="alternate" type="application/json" href="{root}app.json" title="Cetra Light JSON">
 <link rel="alternate" type="text/markdown" href="{root}llms-full.txt" title="Cetra Light Markdown">

@@ -65,4 +65,4 @@ apksigner verify --verbose --print-certs Cetra-Light.apk
 
 The SHA-256 fingerprint of the Android signing certificate is `6de2c5f490357cb2343ec82ffc70fe2eb90b7a83e156b99576b5c8d6c0524b11`.
 
-GitHub Pages serves the `gh-pages` branch, which mirrors the contents of `main/docs`. Keep both trees identical after publishing site changes. The hexadecimal text file in that folder is a public [IndexNow ownership file](https://www.indexnow.org/documentation) scoped to the project path. The sitemap lists the ten canonical language URLs.
+GitHub Pages publishes the `/docs` folder on `main`. The generator keeps the public Google Search Console verification tag in the project homepage's HTML head so Google can recheck ownership after a rebuild. The hexadecimal text file in `docs/` is a public [IndexNow ownership file](https://www.indexnow.org/documentation) scoped to the project path. The sitemap lists the ten canonical language URLs.
