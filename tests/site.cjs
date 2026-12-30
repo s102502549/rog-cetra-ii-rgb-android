@@ -48,6 +48,13 @@ assert.equal(fs.readFileSync(path.join(dir,'llms.txt'),'utf8'),fs.readFileSync(p
       assert.equal(app.softwareVersion,data.version);
       assert.equal(web.name,title);
       assert.equal(web.url,url);
+      const answer = page.locator('details#lights-off[open]');
+      const text = await answer.locator('p').textContent();
+      assert.ok(text.includes('Cetra Light') && text.includes('USB-C') && text.includes('ROG Cetra II'));
+      assert.equal(faq.mainEntity[0]['@id'], url + '#lights-off');
+      assert.deepEqual(faq.mainEntity[0].acceptedAnswer.citation, data.lights_off_sources);
+      assert.deepEqual(await answer.locator('a').evaluateAll(links => links.map(a => a.href)),
+        data.lights_off_sources);
       assert.deepEqual(faq.mainEntity.map(q=>[q.name,q.acceptedAnswer.text]),await page.evaluate(
         ()=>[...document.querySelectorAll('.faq details')].map(d=>[d.querySelector('summary').textContent,d.querySelector('p').textContent])));
       const local = await page.evaluate(base => Array.from(document.querySelectorAll('[href],img[src],script[src]'))

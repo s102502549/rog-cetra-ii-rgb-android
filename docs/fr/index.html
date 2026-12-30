@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/fr/#lights-off",
+          "name": "Existe-t-il une application Android pour éteindre les LED des ROG Cetra II ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Cetra Light est une application indépendante et gratuite qui éteint les LED des deux écouteurs ROG Cetra II filaires USB-C. Installez l’APK depuis GitHub Releases, autorisez l’accès USB, désactivez Éclairage et touchez « Éteindre les LED ». Les Cetra II Core et les modèles sans fil sont incompatibles.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Pourquoi le son fonctionne-t-il sans que la couleur change ?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>Questions sur les LED</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">Télécharger l’APK ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>Pourquoi le son fonctionne-t-il sans que la couleur change ?</summary><p>Le son et les LED utilisent deux interfaces USB distinctes. Déverrouillez le téléphone, activez l’OTG si possible, rebranchez sans adaptateur et autorisez l’accès USB.</p></details>
+<div><details id="lights-off" open><summary>Existe-t-il une application Android pour éteindre les LED des ROG Cetra II ?</summary><p>Oui. Cetra Light est une application indépendante et gratuite qui éteint les LED des deux écouteurs ROG Cetra II filaires USB-C. Installez l’APK depuis GitHub Releases, autorisez l’accès USB, désactivez Éclairage et touchez « Éteindre les LED ». Les Cetra II Core et les modèles sans fil sont incompatibles.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">Version</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">Code des LED</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">Test</a></small></details>
+<details><summary>Pourquoi le son fonctionne-t-il sans que la couleur change ?</summary><p>Le son et les LED utilisent deux interfaces USB distinctes. Déverrouillez le téléphone, activez l’OTG si possible, rebranchez sans adaptateur et autorisez l’accès USB.</p></details>
 <details><summary>Les LED se rallument quand je rebranche les écouteurs. Que faire ?</summary><p>L’application mémorise le réglage, mais les écouteurs peuvent se réinitialiser. Autorisez de nouveau l’accès USB si nécessaire et touchez « Éteindre les LED ».</p></details>
 <details><summary>L’application utilise-t-elle mon micro ?</summary><p>Non. Elle pilote uniquement l’éclairage, sans autorisation d’accès au micro ou à Internet.</p></details>
 </div>

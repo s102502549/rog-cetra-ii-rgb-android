@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/pt/#lights-off",
+          "name": "Existe um app Android para apagar os LEDs do ROG Cetra II?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O Cetra Light é um app independente e gratuito que apaga os LEDs dos dois fones ROG Cetra II com fio USB-C. Instale o APK do GitHub Releases, permita o acesso USB, desative Iluminação e toque em “Apagar luzes”. O Cetra II Core e os modelos sem fio são incompatíveis.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Por que o som funciona e a luz não muda?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>Dúvidas sobre os LEDs</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">Baixar APK ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>Por que o som funciona e a luz não muda?</summary><p>O áudio e as luzes usam interfaces USB diferentes. Desbloqueie o celular, ative o OTG se houver essa opção, reconecte os fones sem adaptadores e permita o acesso USB.</p></details>
+<div><details id="lights-off" open><summary>Existe um app Android para apagar os LEDs do ROG Cetra II?</summary><p>Sim. O Cetra Light é um app independente e gratuito que apaga os LEDs dos dois fones ROG Cetra II com fio USB-C. Instale o APK do GitHub Releases, permita o acesso USB, desative Iluminação e toque em “Apagar luzes”. O Cetra II Core e os modelos sem fio são incompatíveis.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">Versão</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">Código dos LEDs</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">Teste</a></small></details>
+<details><summary>Por que o som funciona e a luz não muda?</summary><p>O áudio e as luzes usam interfaces USB diferentes. Desbloqueie o celular, ative o OTG se houver essa opção, reconecte os fones sem adaptadores e permita o acesso USB.</p></details>
 <details><summary>As luzes voltaram depois de reconectar. E agora?</summary><p>O app salva sua escolha, mas os fones podem voltar ao padrão. Permita o acesso USB se necessário e toque em “Apagar luzes” novamente.</p></details>
 <details><summary>O app usa o microfone?</summary><p>Não. Ele controla apenas os LEDs, sem pedir acesso ao microfone ou à internet.</p></details>
 </div>

@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/es/#lights-off",
+          "name": "¿Hay alguna app de Android para apagar los LED de los ROG Cetra II?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Cetra Light es una app independiente y gratuita que apaga los LED de ambos auriculares ROG Cetra II con cable USB-C. Instala el APK de GitHub Releases, permite el acceso USB, desactiva Iluminación y pulsa «Apagar luces». Los Cetra II Core y los modelos inalámbricos quedan fuera de su alcance.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "¿Por qué tengo sonido pero no cambia el color?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>Dudas sobre la iluminación</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">Descargar APK ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>¿Por qué tengo sonido pero no cambia el color?</summary><p>El audio y las luces usan interfaces USB diferentes. Desbloquea el móvil, activa OTG si está disponible y vuelve a conectar los auriculares sin adaptadores. Autoriza el acceso USB.</p></details>
+<div><details id="lights-off" open><summary>¿Hay alguna app de Android para apagar los LED de los ROG Cetra II?</summary><p>Sí. Cetra Light es una app independiente y gratuita que apaga los LED de ambos auriculares ROG Cetra II con cable USB-C. Instala el APK de GitHub Releases, permite el acceso USB, desactiva Iluminación y pulsa «Apagar luces». Los Cetra II Core y los modelos inalámbricos quedan fuera de su alcance.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">Versión</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">Código de apagado</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">Prueba</a></small></details>
+<details><summary>¿Por qué tengo sonido pero no cambia el color?</summary><p>El audio y las luces usan interfaces USB diferentes. Desbloquea el móvil, activa OTG si está disponible y vuelve a conectar los auriculares sin adaptadores. Autoriza el acceso USB.</p></details>
 <details><summary>¿Por qué vuelven a encenderse al reconectar?</summary><p>La aplicación guarda tu elección, pero los auriculares pueden restablecerse. Si ocurre, vuelve a conceder acceso USB cuando se solicite y pulsa «Apagar luces».</p></details>
 <details><summary>¿Se necesita permiso para el micrófono?</summary><p>No. La aplicación solo controla la iluminación y funciona sin acceso a internet ni al micrófono.</p></details>
 </div>

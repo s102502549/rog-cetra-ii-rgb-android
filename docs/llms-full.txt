@@ -2,6 +2,14 @@
 
 Cetra Light is an independent Android utility for controlling the RGB LEDs on ASUS ROG Cetra II wired USB-C in-ear headphones. It can switch both lights off, apply a solid color, adjust brightness, or use Breathing, Cycle or Strobe. The app is free to download. It runs offline. ASUS does not publish or endorse this app.
 
+## Is there an Android app to turn off ROG Cetra II RGB lighting?
+
+Yes. Cetra Light is a third-party Android app distributed as an APK on GitHub Releases for the wired USB-C ROG Cetra II. The Off setting sends static black to both earpieces. This feature requires USB host access to the lighting interface. It does not apply to Cetra II Core or wireless earbuds.
+
+- [Release and install instructions](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0)
+- [Off command in the released source](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38)
+- [Expected USB bytes in the software test](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
+
 ## How do I turn off the ROG Cetra II RGB lights without a PC?
 
 1. Install the signed Android APK from https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk

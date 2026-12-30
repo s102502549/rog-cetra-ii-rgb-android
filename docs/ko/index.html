@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/ko/#lights-off",
+          "name": "ROG Cetra II LED를 끌 수 있는 안드로이드 앱이 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 무료 비공식 앱인 Cetra Light로 ROG Cetra II USB-C 유선 모델의 양쪽 LED를 끌 수 있습니다. GitHub Releases에서 APK를 설치하고 USB 접근을 허용하세요. ‘조명 효과’를 끈 뒤 ‘조명 끄기’를 누르세요. Cetra II Core와 무선 모델은 지원하지 않습니다.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "소리는 나는데 조명이 바뀌지 않아요.",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>조명 문제 해결</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">APK 다운로드 ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>소리는 나는데 조명이 바뀌지 않아요.</summary><p>오디오와 조명은 서로 다른 USB 인터페이스를 사용합니다. 잠금을 해제하고 OTG 옵션이 있다면 켜세요. 허브 없이 다시 연결하고 USB 접근을 허용하세요.</p></details>
+<div><details id="lights-off" open><summary>ROG Cetra II LED를 끌 수 있는 안드로이드 앱이 있나요?</summary><p>네. 무료 비공식 앱인 Cetra Light로 ROG Cetra II USB-C 유선 모델의 양쪽 LED를 끌 수 있습니다. GitHub Releases에서 APK를 설치하고 USB 접근을 허용하세요. ‘조명 효과’를 끈 뒤 ‘조명 끄기’를 누르세요. Cetra II Core와 무선 모델은 지원하지 않습니다.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">출시 정보</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">조명 제어 코드</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">테스트</a></small></details>
+<details><summary>소리는 나는데 조명이 바뀌지 않아요.</summary><p>오디오와 조명은 서로 다른 USB 인터페이스를 사용합니다. 잠금을 해제하고 OTG 옵션이 있다면 켜세요. 허브 없이 다시 연결하고 USB 접근을 허용하세요.</p></details>
 <details><summary>다시 연결하면 조명이 켜져요.</summary><p>앱은 설정을 기억하지만 이어폰 설정은 초기화될 수 있습니다. 다시 연결하고 필요하면 USB 접근을 허용한 후 ‘조명 끄기’를 누르세요.</p></details>
 <details><summary>마이크 권한이 필요한가요?</summary><p>아니요. 앱은 조명만 제어하며 인터넷이나 마이크 권한을 요청하지 않습니다.</p></details>
 </div>

@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/ja/#lights-off",
+          "name": "ROG Cetra II の LED を消せる Android アプリはありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。無料の非公式 Android アプリ Cetra Light で、有線 USB-C 版 ROG Cetra II の左右の LED を消せます。GitHub Releases から APK をインストールし、USB アクセスを許可します。「ライト効果」をオフにして「消灯する」をタップしてください。Cetra II Core とワイヤレス版は対象外です。",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "音は出るのに色が変わりません。",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>ライトのトラブル</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">APK をダウンロード ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>音は出るのに色が変わりません。</summary><p>音声とライトは別の USB インターフェースを使います。端末のロックを解除し、OTG 設定があればオンにします。ハブを外し、再接続して USB アクセスを許可してください。</p></details>
+<div><details id="lights-off" open><summary>ROG Cetra II の LED を消せる Android アプリはありますか？</summary><p>はい。無料の非公式 Android アプリ Cetra Light で、有線 USB-C 版 ROG Cetra II の左右の LED を消せます。GitHub Releases から APK をインストールし、USB アクセスを許可します。「ライト効果」をオフにして「消灯する」をタップしてください。Cetra II Core とワイヤレス版は対象外です。</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">リリース</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">消灯処理のコード</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">テスト</a></small></details>
+<details><summary>音は出るのに色が変わりません。</summary><p>音声とライトは別の USB インターフェースを使います。端末のロックを解除し、OTG 設定があればオンにします。ハブを外し、再接続して USB アクセスを許可してください。</p></details>
 <details><summary>挿し直すとライトが戻るのはなぜですか？</summary><p>アプリは設定を保存しますが、イヤホン側はリセットされる場合があります。再接続後、必要に応じて USB アクセスを許可し、もう一度「消灯する」をタップします。</p></details>
 <details><summary>マイクや通信の権限は必要ですか？</summary><p>どちらも不要です。アプリはオフラインでライトだけを操作します。音量やノイズキャンセリングの設定は変更しません。</p></details>
 </div>

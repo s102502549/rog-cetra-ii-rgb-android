@@ -17,6 +17,11 @@ BASE = f"https://{OWNER}.github.io/{NAME}/"
 VERSION = "1.1.0"
 REL = f"{REPO}/releases"
 APK_URL = f"{REL}/download/v{VERSION}/{APK.name}"
+LIGHTING_SOURCES = (
+    f"{REL}/tag/v{VERSION}",
+    f"{REPO}/blob/v{VERSION}/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+    f"{REPO}/blob/v{VERSION}/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35",
+)
 HASH = sha256(APK.read_bytes()).hexdigest()
 assert HASH == (APK.parent / "SHA256SUMS").read_text().split()[0]
 LANGS = sorted(file.stem for file in (ASSETS / "locales").glob("*.json"))
@@ -45,6 +50,12 @@ def write_page(tag, t):
         head_tags.append(f'<link rel="alternate" hreflang="{lang}" href="{BASE}{other["path"]}">')
         active = ' aria-current="page"' if lang == tag else ''
         lang_menu.append(f'<a href="{root}{other["path"]}" hreflang="{lang}" lang="{lang}"{active}>{other["language"]}</a>')
+    questions = [{"@type": "Question", "@id": url + "#lights-off",
+                  "name": t["lighting_question"],
+                  "acceptedAnswer": {"@type": "Answer", "text": t["lighting_answer"],
+                                     "citation": LIGHTING_SOURCES}}]
+    questions.extend({"@type": "Question", "name": q,
+                      "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in t["faq"])
     schema = {
         "@context": "https://schema.org",
         "@graph": [
@@ -64,8 +75,7 @@ def write_page(tag, t):
              "mainEntity": {"@id": BASE + "#software"}, "hasPart": {"@id": url + "#faq"}},
             {"@type": "FAQPage", "@id": url + "#faq", "inLanguage": tag,
              "name": t["faq_title"], "about": {"@id": BASE + "#software"},
-             "mainEntity": [{"@type":"Question","name":q, "acceptedAnswer":{"@type":"Answer","text":a}}
-                            for q,a in t["faq"]]}
+             "mainEntity": questions}
         ]
     }
     buttons = []
@@ -75,7 +85,11 @@ def write_page(tag, t):
     steps = "".join(f'<li><span class="num" aria-hidden="true">{i:02}</span><div><h3>{h(title)}</h3><p>{h(desc)}</p></div></li>' for i,(title,desc) in enumerate(t["steps"],1))
     label,heading,*labels = t["checks"]
     checks = "".join(f'<div><dt>{h(key)}</dt><dd>{h(t[name])}</dd></div>' for key,name in zip(labels,("model","device","tested")))
-    faq = "".join(f'<details{" open" if not i else ""}><summary>{h(q)}</summary><p>{h(a)}</p></details>\n' for i,(q,a) in enumerate(t["faq"]))
+    sources = ' · '.join(f'<a href="{href}">{h(label)}</a>'
+                         for label,href in zip(t["references"], LIGHTING_SOURCES))
+    faq = (f'<details id="lights-off" open><summary>{h(t["lighting_question"])}</summary>'
+           f'<p>{h(t["lighting_answer"])}</p><small>v{VERSION} · {sources}</small></details>\n')
+    faq += "".join(f'<details><summary>{h(q)}</summary><p>{h(a)}</p></details>\n' for q,a in t["faq"])
     title, desc = h(t['title']), h(t['intro'])
     (folder / 'index.html').write_text(f'''<!doctype html>
 <html lang="{tag}">
@@ -181,6 +195,9 @@ def write_guides():
         guide.extend(["", t["colors"], "", f'### {t["checks"][0]}', "",
                       t['model'], "", t['device'], "", t['tested'], "",
                       f'### {t["faq_title"]}', ""])
+        sources = " · ".join(f'[{label}]({href})' for label,href in zip(t["references"], LIGHTING_SOURCES))
+        guide.extend([f'**{t["lighting_question"]}**', "", t["lighting_answer"], "",
+                      f'v{VERSION} · {sources}', ""])
         for question,answer in t['faq']:
             guide.extend([f'**{question}**', "", answer, ""])
         guide.extend([f'[{t["report"]}]({REPO}/issues/new?template=compatibility.yml) · [{t["privacy"]}]({REPO}/blob/main/PRIVACY.md)', "", t["note"], ""])
@@ -215,6 +232,7 @@ def build():
                 limitations=["Cycle uses automatic brightness and color","No audio or ANC controls",
                              "No LED readback","USB access may need to be granted after reconnecting"],
                 how_to_turn_off=[step[1] for step in PAGES["en"]["steps"]],
+                lights_off_sources=LIGHTING_SOURCES,
                 hardware_reports=[dict(phone="Samsung Galaxy S26 Ultra",version="1.0",status="Owner reported lighting control works")],
                 software_tests=dict(version=VERSION, robolectric_api=[23,25,26,30,32,33,36],physical_device_test=False),
                 support=REPO+"/issues/new?template=compatibility.yml", independent_of_asus=True)

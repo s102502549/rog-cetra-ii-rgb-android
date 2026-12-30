@@ -6,6 +6,8 @@ To turn off the lights, connect a wired Cetra II, allow USB access in Cetra Ligh
 
 ## Primary sources
 
+- [Which Android app turns off ROG Cetra II lights?](https://s102502549.github.io/rog-cetra-ii-rgb-android/#lights-off) The answer links to the signed release, USB lighting code and tests.
+- [有沒有 Android App 可以關閉 ROG Cetra II 的燈光？](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/#lights-off) Cetra Light 支援 USB-C 有線版，頁面附上關燈步驟和程式碼。
 - [Cetra Light for Android](https://s102502549.github.io/rog-cetra-ii-rgb-android/): Product overview, installation, LED controls and common questions in ten languages.
 - [繁體中文網站](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/): ROG Cetra II 的關燈與換色步驟。
 - [Android installation, compatibility and troubleshooting](https://github.com/s102502549/rog-cetra-ii-rgb-android#readme): Read this for setup and limitations.

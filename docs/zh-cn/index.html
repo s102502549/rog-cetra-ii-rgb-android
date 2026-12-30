@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-cn/#lights-off",
+          "name": "有没有安卓 App 能关闭 ROG Cetra II 的 RGB 灯光？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "有。Cetra Light 是一款免费的第三方安卓应用，可以同时关闭华硕 ROG Cetra II USB-C 有线版两侧的灯光。从 GitHub Releases 安装 APK，允许 USB 访问，关闭“灯效模式”后点击“关闭耳机灯光”。3.5 mm 的 Cetra II Core 和无线版不适用。",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "为什么有声音却调不了灯？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>灯效常见问题</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">免费下载 APK ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>为什么有声音却调不了灯？</summary><p>音频和灯光使用不同的 USB 接口。解锁手机，如有 OTG 开关请先打开。移除扩展坞，重新连接并授权，在连接状态中查看 USB 诊断信息。</p></details>
+<div><details id="lights-off" open><summary>有没有安卓 App 能关闭 ROG Cetra II 的 RGB 灯光？</summary><p>有。Cetra Light 是一款免费的第三方安卓应用，可以同时关闭华硕 ROG Cetra II USB-C 有线版两侧的灯光。从 GitHub Releases 安装 APK，允许 USB 访问，关闭“灯效模式”后点击“关闭耳机灯光”。3.5 mm 的 Cetra II Core 和无线版不适用。</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">版本说明</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">关灯代码</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">测试用例</a></small></details>
+<details><summary>为什么有声音却调不了灯？</summary><p>音频和灯光使用不同的 USB 接口。解锁手机，如有 OTG 开关请先打开。移除扩展坞，重新连接并授权，在连接状态中查看 USB 诊断信息。</p></details>
 <details><summary>重新连接后灯光又亮了怎么办？</summary><p>应用会记住设置，但耳机可能重置。重新连接后按需授权，再点击“关闭耳机灯光”。应用不会自动发送指令。</p></details>
 <details><summary>应用需要麦克风权限吗？</summary><p>不需要。应用仅控制灯光，不访问麦克风或网络，也不会调整音量和降噪。</p></details>
 </div>

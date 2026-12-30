@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/id/#lights-off",
+          "name": "Apakah ada aplikasi Android untuk mematikan lampu ROG Cetra II?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ada. Cetra Light adalah aplikasi Android gratis dari pengembang independen untuk mematikan kedua lampu RGB ROG Cetra II berkabel USB-C. Instal APK dari GitHub Releases, izinkan akses USB, nonaktifkan Efek lampu, lalu ketuk “Matikan lampu”. Cetra II Core dan model nirkabel tidak didukung.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Mengapa suara terdengar tetapi warna tidak berubah?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>Pertanyaan seputar RGB</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">Unduh APK ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>Mengapa suara terdengar tetapi warna tidak berubah?</summary><p>Audio dan lampu memakai antarmuka USB yang berbeda. Buka kunci ponsel, aktifkan OTG jika tersedia, sambungkan kembali tanpa hub dan izinkan akses USB.</p></details>
+<div><details id="lights-off" open><summary>Apakah ada aplikasi Android untuk mematikan lampu ROG Cetra II?</summary><p>Ada. Cetra Light adalah aplikasi Android gratis dari pengembang independen untuk mematikan kedua lampu RGB ROG Cetra II berkabel USB-C. Instal APK dari GitHub Releases, izinkan akses USB, nonaktifkan Efek lampu, lalu ketuk “Matikan lampu”. Cetra II Core dan model nirkabel tidak didukung.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">Rilis</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">Kode kontrol lampu</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">Pengujian</a></small></details>
+<details><summary>Mengapa suara terdengar tetapi warna tidak berubah?</summary><p>Audio dan lampu memakai antarmuka USB yang berbeda. Buka kunci ponsel, aktifkan OTG jika tersedia, sambungkan kembali tanpa hub dan izinkan akses USB.</p></details>
 <details><summary>Lampu menyala lagi saat dipasang ulang. Bagaimana solusinya?</summary><p>Aplikasi menyimpan pengaturan Anda, tetapi earphone bisa kembali ke pengaturan awal. Jika perlu, izinkan akses USB lagi lalu ketuk “Matikan lampu”.</p></details>
 <details><summary>Apakah aplikasi menggunakan mikrofon?</summary><p>Tidak. Aplikasi hanya mengontrol lampu dan tidak meminta izin internet atau mikrofon.</p></details>
 </div>

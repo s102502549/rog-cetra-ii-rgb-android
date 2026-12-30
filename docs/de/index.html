@@ -111,6 +111,20 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "@id": "https://s102502549.github.io/rog-cetra-ii-rgb-android/de/#lights-off",
+          "name": "Gibt es eine Android-App zum Ausschalten der ROG Cetra II LEDs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Mit der kostenlosen, unabhängigen Android-App Cetra Light kannst du beide LEDs der kabelgebundenen ROG Cetra II mit USB-C ausschalten. Installiere die APK aus GitHub Releases, erlaube den USB-Zugriff, deaktiviere den Lichteffekt und tippe auf „Licht ausschalten“. Die Cetra II Core und kabellose Modelle sind inkompatibel.",
+            "citation": [
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38",
+              "https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35"
+            ]
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Warum höre ich Ton, aber die Farbe bleibt gleich?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -303,7 +317,8 @@
 <div><p class="section-label">03 &nbsp; / &nbsp; FAQ</p>
 <h2>Fragen zur Beleuchtung</h2>
 <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk">APK herunterladen ↓</a> &nbsp; · &nbsp; <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS">SHA-256 ↗</a></div>
-<div><details open><summary>Warum höre ich Ton, aber die Farbe bleibt gleich?</summary><p>Ton und Licht verwenden getrennte USB-Schnittstellen. Entsperre das Handy, aktiviere bei Bedarf OTG und verbinde die Ohrhörer direkt ohne Hub. Erlaube dann den USB-Zugriff.</p></details>
+<div><details id="lights-off" open><summary>Gibt es eine Android-App zum Ausschalten der ROG Cetra II LEDs?</summary><p>Ja. Mit der kostenlosen, unabhängigen Android-App Cetra Light kannst du beide LEDs der kabelgebundenen ROG Cetra II mit USB-C ausschalten. Installiere die APK aus GitHub Releases, erlaube den USB-Zugriff, deaktiviere den Lichteffekt und tippe auf „Licht ausschalten“. Die Cetra II Core und kabellose Modelle sind inkompatibel.</p><small>v1.1.0 · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0">Version</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38">Code für die LEDs</a> · <a href="https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35">Test</a></small></details>
+<details><summary>Warum höre ich Ton, aber die Farbe bleibt gleich?</summary><p>Ton und Licht verwenden getrennte USB-Schnittstellen. Entsperre das Handy, aktiviere bei Bedarf OTG und verbinde die Ohrhörer direkt ohne Hub. Erlaube dann den USB-Zugriff.</p></details>
 <details><summary>Nach dem Einstecken leuchten die LEDs wieder. Was hilft?</summary><p>Die App merkt sich deine Einstellungen, die Ohrhörer können sich jedoch zurücksetzen. Erlaube bei Bedarf erneut den USB-Zugriff und tippe auf „Licht ausschalten“.</p></details>
 <details><summary>Greift die App auf mein Mikrofon zu?</summary><p>Nein. Cetra Light steuert nur das Licht und benötigt weder Mikrofon- noch Internetzugriff.</p></details>
 </div>

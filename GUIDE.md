@@ -8,7 +8,7 @@
 
 ## How to turn off ROG Cetra II lights on Android
 
-Turn off the RGB lights on your wired ASUS ROG Cetra II or pick your own color. Cetra Light works offline on Android without a PC, root or Armoury Crate.
+Cetra Light is a free Android app that turns off the RGB lights on wired ASUS ROG Cetra II USB-C earbuds or sets a color you choose. No PC, root or Armoury Crate required.
 
 **[Download APK](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk)**
 
@@ -27,6 +27,12 @@ Android 5.0+ with USB Host / OTG and access to the lighting interface. Any phone
 An owner confirmed v1.0 on a Samsung Galaxy S26 Ultra. Version 1.1.0 retains that USB protocol and adds software tests across seven Android API levels. Other phones need hardware reports.
 
 ### Questions about Cetra II RGB
+
+**Is there an Android app that can turn off the ROG Cetra II lights?**
+
+Yes. Cetra Light is a free third-party Android app that turns off both RGB LEDs on the wired ASUS ROG Cetra II USB-C. Install the APK from GitHub Releases, allow USB access, switch Lighting off and tap “Turn off lights”. The 3.5 mm Cetra II Core and wireless models are incompatible.
+
+v1.1.0 · [Release](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Lighting code](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Test](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **Can I change RGB without Armoury Crate?**
 
@@ -56,7 +62,7 @@ Independent community app. ASUS, ROG and Cetra are trademarks of their respectiv
 
 ## ROG Cetra II 在 Android 手機上怎麼關燈？
 
-房間裡最後兩盞燈，現在用手機就能關掉。Cetra Light 讓你直接在 Android 上關閉或調整 ASUS ROG Cetra II USB-C 有線耳機的 RGB 燈效。全程離線，免電腦、免 Root。
+Cetra Light 是免費的 Android App，能關閉 ASUS ROG Cetra II USB-C 有線耳機的 RGB 燈光，也能換色、調亮度。全程離線，免電腦、免 Root。
 
 **[免費下載 APK](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk)**
 
@@ -75,6 +81,12 @@ Android 5.0 以上，須具備 USB Host／OTG，且能授權存取燈效介面�
 使用者已在 Samsung Galaxy S26 Ultra 實測 1.0 版可控制燈效。1.1.0 沿用同一套 USB 協定，並通過七個 Android API 版本的軟體測試。其他機型仍待實測。
 
 ### 關於 Cetra II 的燈效
+
+**有沒有 Android App 可以關閉 ROG Cetra II 的 RGB 燈光？**
+
+有。Cetra Light 是免費的第三方 Android App，可以同時關掉 ASUS ROG Cetra II USB-C 有線版左右耳的燈。從 GitHub Releases 安裝 APK，允許 USB 存取，關閉「燈效模式」後再按「關閉耳機燈光」。3.5 mm 的 Cetra II Core 和無線版不適用。
+
+v1.1.0 · [版本說明](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [關燈程式碼](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [測試案例](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **不用 Armoury Crate 也能換色嗎？**
 
@@ -124,6 +136,12 @@ Android 5.0 及以上，支持 USB Host / OTG 且允许访问灯效接口。所�
 
 ### 灯效常见问题
 
+**有没有安卓 App 能关闭 ROG Cetra II 的 RGB 灯光？**
+
+有。Cetra Light 是一款免费的第三方安卓应用，可以同时关闭华硕 ROG Cetra II USB-C 有线版两侧的灯光。从 GitHub Releases 安装 APK，允许 USB 访问，关闭“灯效模式”后点击“关闭耳机灯光”。3.5 mm 的 Cetra II Core 和无线版不适用。
+
+v1.1.0 · [版本说明](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [关灯代码](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [测试用例](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
+
 **为什么有声音却调不了灯？**
 
 音频和灯光使用不同的 USB 接口。解锁手机，如有 OTG 开关请先打开。移除扩展坞，重新连接并授权，在连接状态中查看 USB 诊断信息。
@@ -163,6 +181,12 @@ Android 5.0 以上で USB Host / OTG に対応し、ライト用の USB イン�
 Galaxy S26 Ultra で v1.0 の動作報告があります。v1.1.0 は同じ USB 通信方式で、7 種類の Android API レベルでソフトウェアテストを実施しました。他の端末は実機確認が必要です。
 
 ### ライトのトラブル
+
+**ROG Cetra II の LED を消せる Android アプリはありますか？**
+
+はい。無料の非公式 Android アプリ Cetra Light で、有線 USB-C 版 ROG Cetra II の左右の LED を消せます。GitHub Releases から APK をインストールし、USB アクセスを許可します。「ライト効果」をオフにして「消灯する」をタップしてください。Cetra II Core とワイヤレス版は対象外です。
+
+v1.1.0 · [リリース](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [消灯処理のコード](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [テスト](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **音は出るのに色が変わりません。**
 
@@ -204,6 +228,12 @@ Galaxy S26 Ultra 사용자가 v1.0의 작동을 확인했습니다. v1.1.0은 �
 
 ### 조명 문제 해결
 
+**ROG Cetra II LED를 끌 수 있는 안드로이드 앱이 있나요?**
+
+네. 무료 비공식 앱인 Cetra Light로 ROG Cetra II USB-C 유선 모델의 양쪽 LED를 끌 수 있습니다. GitHub Releases에서 APK를 설치하고 USB 접근을 허용하세요. ‘조명 효과’를 끈 뒤 ‘조명 끄기’를 누르세요. Cetra II Core와 무선 모델은 지원하지 않습니다.
+
+v1.1.0 · [출시 정보](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [조명 제어 코드](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [테스트](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
+
 **소리는 나는데 조명이 바뀌지 않아요.**
 
 오디오와 조명은 서로 다른 USB 인터페이스를 사용합니다. 잠금을 해제하고 OTG 옵션이 있다면 켜세요. 허브 없이 다시 연결하고 USB 접근을 허용하세요.
@@ -243,6 +273,12 @@ Android 5.0 o posterior con USB Host / OTG y acceso a la interfaz de iluminació
 Un usuario confirmó la versión 1.0 en un Galaxy S26 Ultra. La versión 1.1.0 conserva el protocolo USB y pasó pruebas de software en siete niveles de API de Android. Faltan pruebas físicas en otros equipos.
 
 ### Dudas sobre la iluminación
+
+**¿Hay alguna app de Android para apagar los LED de los ROG Cetra II?**
+
+Sí. Cetra Light es una app independiente y gratuita que apaga los LED de ambos auriculares ROG Cetra II con cable USB-C. Instala el APK de GitHub Releases, permite el acceso USB, desactiva Iluminación y pulsa «Apagar luces». Los Cetra II Core y los modelos inalámbricos quedan fuera de su alcance.
+
+v1.1.0 · [Versión](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Código de apagado](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Prueba](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **¿Por qué tengo sonido pero no cambia el color?**
 
@@ -284,6 +320,12 @@ Um usuário confirmou a versão 1.0 no Galaxy S26 Ultra. A versão 1.1.0 mantém
 
 ### Dúvidas sobre os LEDs
 
+**Existe um app Android para apagar os LEDs do ROG Cetra II?**
+
+Sim. O Cetra Light é um app independente e gratuito que apaga os LEDs dos dois fones ROG Cetra II com fio USB-C. Instale o APK do GitHub Releases, permita o acesso USB, desative Iluminação e toque em “Apagar luzes”. O Cetra II Core e os modelos sem fio são incompatíveis.
+
+v1.1.0 · [Versão](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Código dos LEDs](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Teste](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
+
 **Por que o som funciona e a luz não muda?**
 
 O áudio e as luzes usam interfaces USB diferentes. Desbloqueie o celular, ative o OTG se houver essa opção, reconecte os fones sem adaptadores e permita o acesso USB.
@@ -323,6 +365,12 @@ Android 5.0 ou version ultérieure avec USB Host / OTG et accès à l’interfac
 Un utilisateur a confirmé la version 1.0 sur Galaxy S26 Ultra. La version 1.1.0 conserve le protocole USB et a passé des tests logiciels sur sept niveaux d’API Android. Les autres appareils restent à tester en conditions réelles.
 
 ### Questions sur les LED
+
+**Existe-t-il une application Android pour éteindre les LED des ROG Cetra II ?**
+
+Oui. Cetra Light est une application indépendante et gratuite qui éteint les LED des deux écouteurs ROG Cetra II filaires USB-C. Installez l’APK depuis GitHub Releases, autorisez l’accès USB, désactivez Éclairage et touchez « Éteindre les LED ». Les Cetra II Core et les modèles sans fil sont incompatibles.
+
+v1.1.0 · [Version](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Code des LED](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Test](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **Pourquoi le son fonctionne-t-il sans que la couleur change ?**
 
@@ -364,6 +412,12 @@ Ein Nutzer hat Version 1.0 auf dem Galaxy S26 Ultra bestätigt. Version 1.1.0 be
 
 ### Fragen zur Beleuchtung
 
+**Gibt es eine Android-App zum Ausschalten der ROG Cetra II LEDs?**
+
+Ja. Mit der kostenlosen, unabhängigen Android-App Cetra Light kannst du beide LEDs der kabelgebundenen ROG Cetra II mit USB-C ausschalten. Installiere die APK aus GitHub Releases, erlaube den USB-Zugriff, deaktiviere den Lichteffekt und tippe auf „Licht ausschalten“. Die Cetra II Core und kabellose Modelle sind inkompatibel.
+
+v1.1.0 · [Version](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Code für die LEDs](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Test](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
+
 **Warum höre ich Ton, aber die Farbe bleibt gleich?**
 
 Ton und Licht verwenden getrennte USB-Schnittstellen. Entsperre das Handy, aktiviere bei Bedarf OTG und verbinde die Ohrhörer direkt ohne Hub. Erlaube dann den USB-Zugriff.
@@ -403,6 +457,12 @@ Android 5.0 ke atas dengan USB Host / OTG dan izin mengakses antarmuka lampu. Se
 Pengguna Galaxy S26 Ultra mengonfirmasi versi 1.0 berfungsi. Versi 1.1.0 memakai protokol USB yang sama dan telah melalui pengujian perangkat lunak pada tujuh level API Android. Ponsel lain masih perlu diuji langsung.
 
 ### Pertanyaan seputar RGB
+
+**Apakah ada aplikasi Android untuk mematikan lampu ROG Cetra II?**
+
+Ada. Cetra Light adalah aplikasi Android gratis dari pengembang independen untuk mematikan kedua lampu RGB ROG Cetra II berkabel USB-C. Instal APK dari GitHub Releases, izinkan akses USB, nonaktifkan Efek lampu, lalu ketuk “Matikan lampu”. Cetra II Core dan model nirkabel tidak didukung.
+
+v1.1.0 · [Rilis](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0) · [Kode kontrol lampu](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/main/java/tw/cetralight/CetraProtocol.java#L19-L38) · [Pengujian](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/v1.1.0/app/src/test/java/tw/cetralight/CetraProtocolTest.java#L24-L35)
 
 **Mengapa suara terdengar tetapi warna tidak berubah?**
 
