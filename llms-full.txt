@@ -40,6 +40,9 @@ No internet, microphone or shared storage permission is declared. No PC, account
 
 ## Version and primary evidence
 
+- Project website https://s102502549.github.io/rog-cetra-ii-rgb-android/
+- Machine-readable compatibility https://s102502549.github.io/rog-cetra-ii-rgb-android/app.json
+- Multilingual site map https://s102502549.github.io/rog-cetra-ii-rgb-android/sitemap.xml
 - Project and instructions https://github.com/s102502549/rog-cetra-ii-rgb-android
 - Release https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/tag/v1.1.0
 - APK https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk
