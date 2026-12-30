@@ -1,6 +1,6 @@
 [![Lights out. Sound on. Cetra Light for Android](https://raw.githubusercontent.com/s102502549/rog-cetra-ii-rgb-android/v1.1.0/docs/assets/cetra-light.png)](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk)
 
-**[Download Cetra-Light.apk](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk)** · [Checksums](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS) · [繁中說明](https://github.com/s102502549/rog-cetra-ii-rgb-android/blob/main/README.zh-TW.md)
+**[Download Cetra-Light.apk](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/Cetra-Light.apk)** · [Interactive preview & setup](https://s102502549.github.io/rog-cetra-ii-rgb-android/) · [Checksums](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/download/v1.1.0/SHA256SUMS) · [繁中說明](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/)
 
 The room is dark. Your playlist is still going. Two tiny lights are still on.
 

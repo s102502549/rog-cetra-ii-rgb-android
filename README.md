@@ -1,6 +1,8 @@
 # Cetra Light · ROG Cetra II RGB control for Android
 
-[**Download the signed Android APK**](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk) · [Release notes & SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest) · [繁體中文](README.zh-TW.md) · [10 languages](GUIDE.md)
+[**Download the signed Android APK**](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk) · [Try the color preview](https://s102502549.github.io/rog-cetra-ii-rgb-android/) · [Release notes & SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest) · [繁體中文](README.zh-TW.md) · [10 languages](GUIDE.md)
+
+[English](https://s102502549.github.io/rog-cetra-ii-rgb-android/) · [繁體中文](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/) · [简体中文](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-cn/) · [日本語](https://s102502549.github.io/rog-cetra-ii-rgb-android/ja/) · [한국어](https://s102502549.github.io/rog-cetra-ii-rgb-android/ko/) · [Español](https://s102502549.github.io/rog-cetra-ii-rgb-android/es/) · [Português](https://s102502549.github.io/rog-cetra-ii-rgb-android/pt/) · [Français](https://s102502549.github.io/rog-cetra-ii-rgb-android/fr/) · [Deutsch](https://s102502549.github.io/rog-cetra-ii-rgb-android/de/) · [Bahasa Indonesia](https://s102502549.github.io/rog-cetra-ii-rgb-android/id/)
 
 [![Lights out. Sound on. Cetra Light controls the RGB LEDs on wired ROG Cetra II earbuds from Android.](docs/assets/cetra-light.png)](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest)
 
@@ -45,9 +47,7 @@ The app remembers your last edit. Opening it or plugging in the earbuds never au
 
 **Hardware evidence.** A Samsung Galaxy S26 Ultra owner confirmed lighting control with v1.0 and wired Cetra II. Version 1.1.0 keeps the same lighting protocol. Its broader Android support has been tested in software. Other phone and firmware combinations still need hands-on reports.
 
-Android 5–7 and devices without a working modern WebView get compact native controls with RGB sliders. The full interface adds an animated preview and HEX entry. The app follows your device language and includes these 10 languages.
-
-[English](GUIDE.md#en) · [繁體中文](README.zh-TW.md) · [简体中文](GUIDE.md#zh-hans) · [日本語](GUIDE.md#ja) · [한국어](GUIDE.md#ko) · [Español](GUIDE.md#es) · [Português](GUIDE.md#pt) · [Français](GUIDE.md#fr) · [Deutsch](GUIDE.md#de) · [Bahasa Indonesia](GUIDE.md#id)
+Android 5–7 and devices without a working modern WebView get compact native controls with RGB sliders. The full interface adds an animated preview and HEX entry. The app follows your device language. [Read the step-by-step instructions in all 10 languages](GUIDE.md).
 
 ## Audio works but the LEDs won't change
 
@@ -62,6 +62,6 @@ Android 5–7 and devices without a working modern WebView get compact native co
 
 The APK requests no network, shared storage or microphone permission. Android may mention audio in its USB prompt because the headset includes a microphone. Cetra Light only writes to the lighting interface. [Privacy details](PRIVACY.md) · [Build instructions, tests & USB protocol](DEVELOPMENT.md)
 
-[Project summary](llms.txt) · [Machine-readable compatibility & downloads](docs/app.json) · [Questions and answers in plain text](docs/llms-full.txt) · [Media kit](PRESS.md)
+[Project summary](https://s102502549.github.io/rog-cetra-ii-rgb-android/llms.txt) · [Machine-readable compatibility & downloads](https://s102502549.github.io/rog-cetra-ii-rgb-android/app.json) · [Questions and answers in plain text](https://s102502549.github.io/rog-cetra-ii-rgb-android/llms-full.txt) · [Media kit](PRESS.md)
 
 This community project is independent of ASUS. ASUS, ROG and Cetra are trademarks of their respective owner.

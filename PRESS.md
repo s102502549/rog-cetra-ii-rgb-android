@@ -2,6 +2,8 @@
 
 [English cover](docs/assets/cetra-light.png) · [繁體中文封面](docs/assets/cetra-light-zh.png) · [Android interface](docs/assets/app-en.jpg) · [繁體中文介面](docs/assets/app-zh-Hant.jpg) · [10-language guide](GUIDE.md)
 
+[Cetra Light website](https://s102502549.github.io/rog-cetra-ii-rgb-android/) · [繁體中文網站](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/)
+
 ## Lights out. Sound on.
 
 The room is dark. Your favorite track is halfway through. Two tiny lights are still on.
@@ -18,7 +20,7 @@ For wired ASUS ROG Cetra II USB-C earbuds and Android 5.0+ devices with USB Host
 
 The room is dark except for your earbuds. Turn off ROG Cetra II USB-C lighting or change its color with Cetra Light on Android. Free, offline, no root or PC. Requires USB Host / OTG.
 
-https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest
+https://s102502549.github.io/rog-cetra-ii-rgb-android/
 
 ## 關掉燈光，繼續聽歌。
 
@@ -38,4 +40,4 @@ https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest
 
 房間都暗了，ROG Cetra II 還在亮？用 **Cetra Light**，直接在 Android 手機上關燈、換色、調亮度。免電腦、免 Root，全程離線。適用於 USB-C 有線版與支援 USB Host／OTG 的 Android 裝置。
 
-https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest
+https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/

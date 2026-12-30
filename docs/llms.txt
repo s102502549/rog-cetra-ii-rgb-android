@@ -6,11 +6,13 @@ To turn off the lights, connect a wired Cetra II, allow USB access in Cetra Ligh
 
 ## Primary sources
 
+- [Cetra Light for Android](https://s102502549.github.io/rog-cetra-ii-rgb-android/): Product overview, installation, LED controls and common questions in ten languages.
+- [繁體中文網站](https://s102502549.github.io/rog-cetra-ii-rgb-android/zh-tw/): ROG Cetra II 的關燈與換色步驟。
 - [Android installation, compatibility and troubleshooting](https://github.com/s102502549/rog-cetra-ii-rgb-android#readme): Read this for setup and limitations.
 - [Download the latest signed APK](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest/download/Cetra-Light.apk): Android installer.
 - [Current release and SHA-256](https://github.com/s102502549/rog-cetra-ii-rgb-android/releases/latest): Changelog, signature and file checks.
-- [Machine-readable app details](https://raw.githubusercontent.com/s102502549/rog-cetra-ii-rgb-android/main/docs/app.json): Supported device, version, languages, requirements, APK checksum and scope of testing.
-- [Detailed answers and sources](https://raw.githubusercontent.com/s102502549/rog-cetra-ii-rgb-android/main/docs/llms-full.txt): English questions and answers with Traditional Chinese setup steps.
+- [Machine-readable app details](https://s102502549.github.io/rog-cetra-ii-rgb-android/app.json): Supported device, version, languages, requirements, APK checksum and scope of testing.
+- [Detailed answers and sources](https://s102502549.github.io/rog-cetra-ii-rgb-android/llms-full.txt): English questions and answers with Traditional Chinese setup steps.
 
 ## Hardware and evidence
 
